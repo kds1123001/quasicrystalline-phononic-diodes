@@ -20,6 +20,7 @@ quasicrystalline-phononic-diodes/
 ├── LICENSE        # MIT License
 ├── Makefile       # Build configuration
 └── README.md      #tiki tiki tun magic piggy comes something in the darkkk magic piggy comes
+├── plot_results.py # Python script to run the solver and plot results with matplotlib
 ```
 
 ---
