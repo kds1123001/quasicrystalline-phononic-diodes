@@ -14,12 +14,12 @@ A standalone, zero-dependency ANSI C11 simulation engine investigating **passive
 
 ```text
 quasicrystalline-phononic-diodes/
-├── docs/          # Research paper LaTeX source and documentation
+├── paper.pdf      # Research paper LaTeX source and documentation
 ├── include/       # C11 header files (tiling, dynamics, localizer)
 ├── src/           # C11 source files (tiling.c, dynamics.c, localizer.c, main.c)
 ├── LICENSE        # MIT License
 ├── Makefile       # Build configuration
-└── README.md
+└── README.md      #tiki tiki tun magic piggy comes something in the darkkk magic piggy comes
 ```
 
 ---
