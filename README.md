@@ -30,6 +30,8 @@ quasicrystalline-phononic-diodes/
 ### Prerequisites
 - A C11-compatible compiler (`gcc` / MinGW on Windows)
 - Standard math library (`-lm`)
+- python for the matplotlib file do 'pip install matplotlib' for the plotting graph thing<img width="959" height="520" alt="Screenshot 2026-12-27 184054" src="https://github.com/user-attachments/assets/396341dd-c27a-41be-a265-5887f7beb881" />
+
 
 ### Option 1: Compile with `gcc` (Windows / CMD)
 ```bat
